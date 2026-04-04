@@ -181,14 +181,14 @@ console.log(findMinMax())
  
 
 const student: any = {
-    name: "youssef",
+    name: "simplon",
     age: 19,
-    city:"fhih ben salah",
+    city:"wlad 3li",
     isActive: true,
     hobbies:["artist", "programmer", "youtuber"],
     address:{
-        street:"olad sidi chennane",
-        zip: 2300,
+        street:"chari3 10",
+        zip: 32332,
         country: "morocco"
     }
 };
@@ -198,7 +198,7 @@ console.log(student.name)
 console.log(student.address.country)
 console.log(student.hobbies[1])
 student.city = "Rabat"
-student.email = "youssef@gmail.com"
+student.email = "simplon@gmail.com"
 delete student.isActive
 
 console.log(student)
